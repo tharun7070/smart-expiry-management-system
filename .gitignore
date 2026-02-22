@@ -1,0 +1,41 @@
+# ─── Node.js ───────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Environment Files (NEVER commit secrets) ──────────────
+.env
+.env.local
+.env.production
+.env.staging
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# ─── Logs ──────────────────────────────────────────────────
+backend/logs/
+*.log
+
+# ─── Build Outputs ─────────────────────────────────────────
+frontend/build/
+backend/dist/
+
+# ─── Uploads ───────────────────────────────────────────────
+backend/uploads/
+
+# ─── OS / Editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Testing ───────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Docker ────────────────────────────────────────────────
+# (keep docker-compose.yml but ignore local overrides)
+docker-compose.override.yml
